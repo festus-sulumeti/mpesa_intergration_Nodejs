@@ -8,6 +8,7 @@ The library is the part to import. The server and the agent are the reference fo
 
 ## Safety
 
+
 - Credentials live in the environment. They are never written into tool results or the agent prompt.
 - The default environment is sandbox, and the shortcode defaults to `174379`.
 - Amounts are whole shillings. The agent will not send more than `MPESA_AMOUNT_CAP` (default `10000`).
