@@ -66,6 +66,8 @@ const accepted = await daraja.stkPush({
 
 ## HTTP API
 
+
+
 | Method | Path | Purpose |
 |---|---|---|
 | `GET` | `/` | Service description, with no secrets |
