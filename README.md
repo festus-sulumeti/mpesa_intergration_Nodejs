@@ -26,6 +26,7 @@ pnpm test
 pnpm start
 ```
 
+
 `pnpm start` watches `src/server.ts`. `pnpm build` then `pnpm serve` runs the compiled server. The default port is `5001`.
 
 Set `MPESA_API_KEY` before starting the server. `POST /stk`, `POST /agent`, `POST /b2c`, `POST /reversal`, `POST /balance`, `POST /c2b/register`, and the transaction reads require that key in the `x-api-key` header or as `Authorization: Bearer`. Daraja callbacks stay open and only update a checkout or conversation this server created.
