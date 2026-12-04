@@ -15,6 +15,7 @@ The library is the part to import. The server and the agent are the reference fo
 - Amounts are whole shillings. The agent will not send more than `MPESA_AMOUNT_CAP` (default `10000`).
 - The same idempotency key is not sent to Daraja twice. The default key is the phone, amount, account reference, and Nairobi date.
 - Phone numbers on agent and MCP results are masked. The reference HTTP API returns the full number because that server is yours.
+  
 
 ## Setup
 
